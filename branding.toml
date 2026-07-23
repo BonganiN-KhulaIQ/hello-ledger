@@ -1,4 +1,6 @@
-# 🎨 Make it yours!
+e top of the sidebar (PNG/SVG committed to your fork).
+# A wide "lockup" (mark + name) looks best. Set to "" for no logo.
+logo = "assets/alfa-lockup.svg"# 🎨 Make it yours!
 #
 # This file is the "Add your branding" exercise: the app ships wearing the
 # AI Lab for Accountants brand — replace these values on YOUR fork and it
@@ -6,14 +8,12 @@
 # primaryColor there to match your brand.)
 
 [app]
-name = "hello-ledger"
-tagline = "A tiny general ledger for learning GitHub"
+name = "ByteBank Analytics"
+tagline = "Learning Git, GitHub, Open Source and AI"
 
 [firm]
-# Put your firm's name here — it appears in the sidebar.
-name = "AI Lab for Accountants"
-# Logo shown at the top of the sidebar (PNG/SVG committed to your fork).
-# A wide "lockup" (mark + name) looks best. Set to "" for no logo.
-logo = "assets/alfa-lockup.svg"
+# Put your firm's name here ''-'' it appears in the sidebar.
+name = "ByteBank"
+# Logo shown at the
 # Optional square version, shown when the sidebar is collapsed.
-logo_icon = "assets/alfa-flask.svg"
+logo_icon = " "
